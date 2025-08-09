@@ -9,6 +9,7 @@ import SwiftUI
 
 struct EmojiMemoryGameView: View {
     
+    // ViewModel
     @ObservedObject var game: EmojiMemoryGame
     
     // private state used to temporary track
